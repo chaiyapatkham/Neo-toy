@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamen Rider Geats MagnumBoost - NEO-TOY</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav style="margin-bottom: 3rem;" aria-label="Breadcrumb">
+            <a href="index.html" class="action-trigger" style="text-decoration: none; display: inline-flex; transform: rotate(180deg); margin-right: 10px;" aria-label="Go back">→</a>
+            <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Back to Collection</a>
+        </nav>
+
+        <main class="detail-container">
+            <section class="detail-image-box" aria-label="Product Image Gallery">
+                <div class="tag preorder">Pre-Order</div>
+                <img src="https://images.unsplash.com/photo-1608889174637-3c99800e1791?w=1000" alt="Kamen Rider Geats MagnumBoost Form First Run Edition Figure" class="detail-main-image" fetchpriority="high">
+            </section>
+
+            <section class="detail-info-box" aria-label="Product Specification">
+                <header class="meta-row" style="border: none; padding: 0; margin-bottom: 1rem;">
+                    <span>Bandai Spirits — S.H.Figuarts</span>
+                    <span>Drop 01 / Item #001</span>
+                </header>
+                
+                <h1 class="product-title" style="font-size: 2.5rem; margin-bottom: 1.5rem;">Kamen Rider Geats MagnumBoost Form [First Run Edition]</h1>
+                
+                <div class="price" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 2rem;">฿2,450</div>
+                
+                <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 2.5rem; font-size: 0.95rem;">
+                    ฟิกเกอร์ มาสค์ไรเดอร์กีทส์ แม็กนัมบูสต์ฟอร์ม ล็อตแรกพิเศษลิมิเต็ดเอดิชัน 
+                    ผลิตด้วยวัสดุ PVC/ABS คุณภาพสูงจากไลน์ S.H.Figuarts มาพร้อมกับจุดขยับที่สมจริงและพาร์ทมือเปลี่ยนครบชุด 
+                    สินค้าประทับตรา Hologram แท้ ตรวจสอบการ์ดรับรองเรียบร้อย เหมาะสำหรับนักสะสมระดับไฮเอนด์
+                </p>
+
+                <button type="button" class="buy-button">Secure This Unit</button>
+
+                
+
+
+                
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // 1. คลังข้อมูลสินค้า (อัปเดตเวอร์ชันเพิ่มไอดี 05 และ 06)
+        const riderDatabase = {
+            "01": {
+                name: "Kamen Rider Geats MagnumBoost Form [First Run Edition]",
+                price: "฿2,450",
+                img: "geat.jpg",
+                brand: "Bandai Spirits — S.H.Figuarts",
+                desc: "ฟิกเกอร์ มาสค์ไรเดอร์กีทส์ แม็กนัมบูสต์ฟอร์ม ล็อตแรกพิเศษลิมิเต็ดเอดิชัน ผลิตด้วยวัสดุ PVC/ABS คุณภาพสูงจากไลน์ S.H.Figuarts มาพร้อมกับจุดขยับที่สมจริงและพาร์ทมือเปลี่ยนครบชุด สินค้าประทับตรา Hologram แท้ ตรวจสอบการ์ดรับรองเรียบร้อย เหมาะสำหรับนักสะสมระดับไฮเอนด์"
+            },
+            "02": {
+                name: "Kamen Rider Drive Type Speed — Engineered Display Artifact",
+                price: "฿3,800",
+                img: "drive1.jpg",
+                brand: "Bandai Namco — S.I.C. Series",
+                desc: "โมเดลมาสค์ไรเดอร์ไดร์ฟ ไทป์สปีด งานดีไซน์ตีความใหม่สไตล์ S.I.C. ที่เน้นทรวดทรงจักรกลและชิ้นส่วนเหล็กเสมือนจริง โครงสร้างลงสีเมทัลลิกเงางาม มาพร้อมฐานตั้งดิสเพลย์สุดหรูหรา"
+            },
+            "03": {
+                name: "Kamen Rider 555 - Kamen Rider Faiz Ultimate Article",
+                price: "฿4,200",
+                img: "555.jpg",
+                brand: "Bandai Spirits — Shinkocchou Seihou",
+                desc: "ผลงานระดับมาสเตอร์พีซ Kamen Rider Faiz จากไลน์กระดูกรุ่นท็อป Shinkocchou Seihou สัดส่วนสมจริงเหมือนหลุดมาจากซีรีส์ทางโทรทัศน์ สภาพกล่องคมกริบ การ์ดตรวจสอบสภาพแท้จากสถาบัน"
+            },
+            "04": {
+                name: "Kamen Rider W CycloneJoker Extreme 1/6 Scale Figure",
+                price: "฿11,500",
+                img: "w.jpg",
+                brand: "MEDICOM TOY — RAH GENESIS",
+                desc: "ฟิกเกอร์มาตราส่วน 1/6 แอ็กชันฟิกเกอร์ที่ใช้ผ้าจริงในการตัดเย็บชุด ไรเดอร์ดับเบิลร่างเอกซ์ตรีม รายละเอียดคมชัด มีไฟ LED ส่องสว่างที่ดวงตา ของสะสมระดับแรร์ไอเทมที่ผลิตมาจำนวนจำกัด"
+            },
+            "05": {
+                name: "Kamen Rider Kuuga Mighty Form Model Kit [Metallic Ver.]",
+                price: "฿1,350",
+                img: "kuuga.jpg",
+                brand: "Bandai Spirits — Figure-rise Standard",
+                desc: "พลาสติกโมเดลคิท (Plamo) มาสค์ไรเดอร์คูกะ ไมท์ตี้ฟอร์ม เวอร์ชันทำสีพิเศษเคลือบผิวเมทัลลิกเงางาม แผงประกอบแยกสีมาคมชัด ดีเทลชุดเกราะหน้าอกและเข็มขัดถอดแบบมาจากสไตล์คลาสสิกปี 2000 อย่างสมบูรณ์แบบ"
+            },
+            "06": {
+                name: "Kamen Rider 50th Anniv. × Mastermind Black Sculpture Case",
+                price: "฿24,000",
+                img: "v.jpg",
+                brand: "Bandai Namco — Mastermind Japan Limited",
+                desc: "ผลงานคอลแลบบอเรชันระดับโลกฉลองครบรอบ 50 ปีไรเดอร์ ร่วมกับแบรนด์สตรีทแวร์ไฮเอนด์ Mastermind Japan ตัวฟิกเกอร์มาสค์ไรเดอร์หมายเลข 1 มาในสีดำดุดัน (Jet Black) พร้อมฐานตั้งสกรีนโลโก้หัวกะโหลกอันเป็นเอกลักษณ์ ผลิตจำกัดจำนวนในระดับ Rare Vault เท่านั้น"
+            }
+        };
+
+        // 2. โค้ดระบบค้นหา ID สินค้าจาก URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = urlParams.get('id');
+
+        // 3. นำข้อมูลไปเปลี่ยนบนหน้าเว็บ
+        if (productId && riderDatabase[productId]) {
+            const product = riderDatabase[productId];
+
+            document.title = product.name + " - NEO-TOY";
+            
+            document.querySelector('.product-title').innerText = product.name;
+            document.querySelector('.price').innerText = product.price;
+            document.querySelector('.detail-main-image').src = product.img;
+            document.querySelector('.detail-main-image').alt = product.name;
+            document.querySelector('.detail-info-box p').innerText = product.desc;
+            document.querySelector('.meta-row span:first-child').innerText = product.brand;
+        } else {
+            document.querySelector('.product-title').innerText = "Product Not Found";
+        }
+    </script>
+
+</body>
+</html>
+
+
+
